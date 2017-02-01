@@ -9,3 +9,5 @@
 ## Androidメモ
 - xmlに直接`android:onClick`で直接クリックイベント指定するといい感じ
 - 1行目にエラーが出ちゃう場合は`buildToolsVersion`のバージョンを`compileSdkVersion`に合わせると直るらしい！！！
+- Butter KnifeじゃなくてData Bindingが良さげ  
+  http://qiita.com/izumin5210/items/2784576d86ce6b9b51e6
